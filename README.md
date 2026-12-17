@@ -12,7 +12,7 @@
 
 ## About Me
 
-Passionate Computer Science student & DEPI Egypt Intern specializing in **Data Science and Artificial Intelligence** at Alexandria National University. I build end-to-end machine learning pipelines and interactive web applications using Python and Streamlit. 
+Passionate Computer Science student & graduated DEPI Egypt Intern specializing in **Data Science and Artificial Intelligence** at Alexandria National University. I build end-to-end machine learning pipelines and interactive web applications using Python and Streamlit. 
 
 My projects and internship experience reflect a strong focus on recommendation systems, optimization algorithms, natural language processing, and applying AI to solve real-world problems.
 
